@@ -4,10 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Colten Bounds | Contact</title>
-  <meta name="description" content="Contact Colten Bounds about project management and business communication opportunities.">
+  <meta name="description" content="Contact Colten Bounds about IT support, SOC, incident response, or digital forensics opportunities.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header>
   <nav aria-label="Main navigation">
     <a href="index.html" class="logo">Colten Bounds</a>
@@ -21,9 +22,19 @@
   </nav>
 </header>
 
-<main>
+<main id="main-content">
   <h1>Contact Me</h1>
-  <p>I would love to connect about project management, business communication, or internship opportunities.</p>
+  <p>I'm interested in IT support, SOC analyst, help desk, and digital forensics internship and entry-level roles in the Pullman / Spokane area and remote.</p>
+  <p>If you have an opening, a lab to collaborate on, or a question about one of my forensics projects, I'd love to hear from you. I typically respond within 1 business day.</p>
+
+  <h2>What I Can Help With</h2>
+  <ul>
+    <li>Disk imaging and hash verification</li>
+    <li>Basic incident triage and documentation</li>
+    <li>Evidence handling and chain of custody</li>
+    <li>Clear, factual incident and forensics reporting</li>
+  </ul>
+
   <form id="contactForm" novalidate>
     <label for="fullName">Full Name</label>
     <input type="text" id="fullName" name="fullName" autocomplete="name" aria-describedby="fullNameError" required>
@@ -37,6 +48,16 @@
     <input type="tel" id="phone" name="phone" autocomplete="tel" aria-describedby="phoneError" required>
     <div id="phoneError" class="error" aria-live="polite"></div>
 
+    <label for="topic">What is this about?</label>
+    <select id="topic" name="topic" aria-describedby="topicError" required>
+      <option value="">-- Choose one --</option>
+      <option value="internship">Internship / Job Opportunity</option>
+      <option value="forensics">Forensics Project / Lab</option>
+      <option value="incident">Incident Response Question</option>
+      <option value="other">Other</option>
+    </select>
+    <div id="topicError" class="error" aria-live="polite"></div>
+
     <label for="message">Message</label>
     <textarea id="message" name="message" rows="4" aria-describedby="messageError" required></textarea>
     <div id="messageError" class="error" aria-live="polite"></div>
@@ -44,10 +65,12 @@
     <button type="submit">Send Message</button>
     <div id="formMessage" aria-live="polite"></div>
   </form>
+
+  <p style="margin-top: 2rem;"><strong>Prefer LinkedIn?</strong> Connect with me on <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> and mention you found me through my portfolio.</p>
 </main>
 
 <footer>
-  <p>&copy; 2026 Colten Bounds | Pullman, WA | Capstone Portfolio</p>
+  <p>&copy; 2026 Colten Bounds | Pullman, WA | IT & Computer Forensics Portfolio</p>
   <p><a href="index.html">Home</a> | <a href="projects.html">Projects</a></p>
 </footer>
 <script src="script.js"></script>

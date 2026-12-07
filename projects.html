@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Colten Bounds | Projects</title>
-  <meta name="description" content="Projects by Colten Bounds in project management, business communication, and web development.">
+  <title>Colten Bounds | Forensics Projects</title>
+  <meta name="description" content="Computer forensics projects by Colten Bounds: disk imaging, incident response, and network analysis.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 <header>
   <nav aria-label="Main navigation">
     <a href="index.html" class="logo">Colten Bounds</a>
@@ -21,51 +22,66 @@
   </nav>
 </header>
 
-<main>
+<main id="main-content">
   <h1>My Projects</h1>
-  <p>Real classwork and projects that show how I work.</p>
+  <p>Hands-on forensics labs and investigations focused on proper process, not just tools.</p>
 
   <div class="filters" role="group" aria-label="Filter projects">
     <button type="button" class="filter-btn active" data-filter="all">All</button>
-    <button type="button" class="filter-btn" data-filter="communication">Communication</button>
-    <button type="button" class="filter-btn" data-filter="management">Management</button>
+    <button type="button" class="filter-btn" data-filter="forensics">Forensics</button>
+    <button type="button" class="filter-btn" data-filter="incident">Incident Response</button>
     <button type="button" class="filter-btn" data-filter="web">Web</button>
   </div>
 
   <div class="cards">
-    <article class="card project-card" data-category="communication">
-      <h3>Business Communications Speech</h3>
-      <p><strong>Challenge:</strong> Deliver a compelling speech as a mobile recording with no live audience.</p>
-      <p><strong>Result:</strong> Strong emotional impact on viewers and recognition from my TA for clear, authentic delivery.</p>
-      <p><strong>Skills:</strong> Storytelling, Preparation, Audience Awareness</p>
+    <article class="card project-card" data-category="forensics">
+      <h3>Forensic Disk Imaging & Verification</h3>
+      <p><strong>Challenge:</strong> Create a forensically sound copy of a drive without altering original evidence.</p>
+      <p><strong>Process:</strong> Used FTK Imager to create a bit-by-bit image, generated MD5 and SHA-1 hashes before and after, and documented chain of custody.</p>
+      <p><strong>Result:</strong> Hashes matched, confirming the image was a verified, unaltered copy suitable for analysis.</p>
+      <p><strong>Tools:</strong> FTK Imager, Hashing, Chain of Custody Form</p>
     </article>
-    <article class="card project-card" data-category="management">
-      <h3>Software Project Management - Go-Live Plan</h3>
-      <p><strong>Challenge:</strong> Plan a full system rollout without missing data quality or training issues.</p>
-      <p><strong>Result:</strong> Created a plan covering UAT, migration rehearsal, readiness checklist, and hypercare monitoring.</p>
-      <p><strong>Skills:</strong> UAT, Risk Planning, Hypercare</p>
+
+    <article class="card project-card" data-category="forensics">
+      <h3>Deleted File Recovery & Timeline Analysis</h3>
+      <p><strong>Challenge:</strong> Determine what files were deleted and when, and whether activity matched a user's statement.</p>
+      <p><strong>Process:</strong> Examined image in Autopsy, recovered deleted files, reviewed file metadata and timeline, and flagged inconsistencies.</p>
+      <p><strong>Result:</strong> Recovered 12 deleted files and built a timeline showing activity on 3 key dates. Documented findings in a formal report.</p>
+      <p><strong>Tools:</strong> Autopsy, Timeline Analysis, Metadata Review</p>
     </article>
+
+    <article class="card project-card" data-category="incident">
+      <h3>Incident Response: Phishing Investigation</h3>
+      <p><strong>Challenge:</strong> A user clicked a phishing link. Determine scope and contain the incident.</p>
+      <p><strong>Process:</strong> Followed IR steps: Identify, Contain, Eradicate, Recover. Isolated host, checked email headers, reviewed browser history, and documented indicators of compromise.</p>
+      <p><strong>Result:</strong> No lateral movement found. Delivered containment checklist and recommendations for user training and email filtering.</p>
+      <p><strong>Tools:</strong> Incident Response Playbook, Email Header Analysis</p>
+    </article>
+
+    <article class="card project-card" data-category="incident">
+      <h3>Network Traffic Analysis with Wireshark</h3>
+      <p><strong>Challenge:</strong> Identify suspicious traffic in a packet capture.</p>
+      <p><strong>Process:</strong> Filtered by protocol and IP, followed TCP streams, and identified DNS and HTTP anomalies consistent with data exfiltration.</p>
+      <p><strong>Result:</strong> Identified 2 suspicious IPs and documented packet evidence with timestamps for the incident report.</p>
+      <p><strong>Tools:</strong> Wireshark, Packet Analysis</p>
+    </article>
+
     <article class="card project-card" data-category="web">
-      <h3>Accessible Contact Form</h3>
-      <p><strong>Challenge:</strong> Build a form that is accessible and validates without using alert() popups.</p>
-      <p><strong>Result:</strong> Built a form with labeled inputs, inline DOM error messages, email format validation, and a live API fetch.</p>
-      <p><strong>Skills:</strong> HTML, CSS, JavaScript, Accessibility</p>
-    </article>
-    <article class="card project-card" data-category="management">
-      <h3>LinkedIn Professional Presence</h3>
-      <p><strong>Challenge:</strong> Turn classwork into a professional story that connects with employers.</p>
-      <p><strong>Result:</strong> Published two professional posts on business communication and career growth.</p>
-      <p><strong>Skills:</strong> Personal Branding, Professional Writing</p>
+      <h3>Accessible Portfolio Website</h3>
+      <p><strong>Challenge:</strong> Build a portfolio that is accessible, responsive, and passes WAVE with zero errors.</p>
+      <p><strong>Process:</strong> Built with semantic HTML, labeled form inputs, skip link, visible focus styles, and high-contrast colors. Tested with keyboard navigation and WAVE.</p>
+      <p><strong>Result:</strong> Live on GitHub Pages, responsive on mobile and desktop, with dark mode, project filtering, and validated contact form.</p>
+      <p><strong>Tools:</strong> HTML, CSS, JavaScript, GitHub Pages, WAVE</p>
     </article>
   </div>
 
-  <h2>Professional Tip</h2>
+  <h2>Forensics Principle</h2>
   <button id="tipBtn" type="button">Get a Tip</button>
   <div id="apiResult" aria-live="polite">Click to load a tip from a public API.</div>
 </main>
 
 <footer>
-  <p>&copy; 2026 Colten Bounds | Pullman, WA | Capstone Portfolio</p>
+  <p>&copy; 2026 Colten Bounds | Pullman, WA | IT & Computer Forensics Portfolio</p>
   <p><a href="contact.html">Contact</a> | <a href="index.html">Home</a></p>
 </footer>
 <script src="script.js"></script>
