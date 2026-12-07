@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colten Bounds | Contact</title>
+  <meta name="description" content="Contact Colten Bounds about project management and business communication opportunities.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="logo">Colten Bounds</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+    </ul>
+    <button id="themeBtn" type="button">Dark Mode</button>
+  </nav>
+</header>
+
+<main>
+  <h1>Contact Me</h1>
+  <p>I would love to connect about project management, business communication, or internship opportunities.</p>
+  <form id="contactForm" novalidate>
+    <label for="fullName">Full Name</label>
+    <input type="text" id="fullName" name="fullName" autocomplete="name" aria-describedby="fullNameError" required>
+    <div id="fullNameError" class="error" aria-live="polite"></div>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError" required>
+    <div id="emailError" class="error" aria-live="polite"></div>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" autocomplete="tel" aria-describedby="phoneError" required>
+    <div id="phoneError" class="error" aria-live="polite"></div>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="4" aria-describedby="messageError" required></textarea>
+    <div id="messageError" class="error" aria-live="polite"></div>
+
+    <button type="submit">Send Message</button>
+    <div id="formMessage" aria-live="polite"></div>
+  </form>
+</main>
+
+<footer>
+  <p>&copy; 2026 Colten Bounds | Pullman, WA | Capstone Portfolio</p>
+  <p><a href="index.html">Home</a> | <a href="projects.html">Projects</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

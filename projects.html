@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colten Bounds | Projects</title>
+  <meta name="description" content="Projects by Colten Bounds in project management, business communication, and web development.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="logo">Colten Bounds</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button id="themeBtn" type="button">Dark Mode</button>
+  </nav>
+</header>
+
+<main>
+  <h1>My Projects</h1>
+  <p>Real classwork and projects that show how I work.</p>
+
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button type="button" class="filter-btn active" data-filter="all">All</button>
+    <button type="button" class="filter-btn" data-filter="communication">Communication</button>
+    <button type="button" class="filter-btn" data-filter="management">Management</button>
+    <button type="button" class="filter-btn" data-filter="web">Web</button>
+  </div>
+
+  <div class="cards">
+    <article class="card project-card" data-category="communication">
+      <h3>Business Communications Speech</h3>
+      <p><strong>Challenge:</strong> Deliver a compelling speech as a mobile recording with no live audience.</p>
+      <p><strong>Result:</strong> Strong emotional impact on viewers and recognition from my TA for clear, authentic delivery.</p>
+      <p><strong>Skills:</strong> Storytelling, Preparation, Audience Awareness</p>
+    </article>
+    <article class="card project-card" data-category="management">
+      <h3>Software Project Management - Go-Live Plan</h3>
+      <p><strong>Challenge:</strong> Plan a full system rollout without missing data quality or training issues.</p>
+      <p><strong>Result:</strong> Created a plan covering UAT, migration rehearsal, readiness checklist, and hypercare monitoring.</p>
+      <p><strong>Skills:</strong> UAT, Risk Planning, Hypercare</p>
+    </article>
+    <article class="card project-card" data-category="web">
+      <h3>Accessible Contact Form</h3>
+      <p><strong>Challenge:</strong> Build a form that is accessible and validates without using alert() popups.</p>
+      <p><strong>Result:</strong> Built a form with labeled inputs, inline DOM error messages, email format validation, and a live API fetch.</p>
+      <p><strong>Skills:</strong> HTML, CSS, JavaScript, Accessibility</p>
+    </article>
+    <article class="card project-card" data-category="management">
+      <h3>LinkedIn Professional Presence</h3>
+      <p><strong>Challenge:</strong> Turn classwork into a professional story that connects with employers.</p>
+      <p><strong>Result:</strong> Published two professional posts on business communication and career growth.</p>
+      <p><strong>Skills:</strong> Personal Branding, Professional Writing</p>
+    </article>
+  </div>
+
+  <h2>Professional Tip</h2>
+  <button id="tipBtn" type="button">Get a Tip</button>
+  <div id="apiResult" aria-live="polite">Click to load a tip from a public API.</div>
+</main>
+
+<footer>
+  <p>&copy; 2026 Colten Bounds | Pullman, WA | Capstone Portfolio</p>
+  <p><a href="contact.html">Contact</a> | <a href="index.html">Home</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
