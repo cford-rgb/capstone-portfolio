@@ -1,84 +1,88 @@
-document.addEventListener('DOMContentLoaded', function() {
-  // Mobile Menu
-  const menuBtn = document.getElementById('menuBtn');
-  const navLinks = document.getElementById('navLinks');
-  if (menuBtn) {
-    menuBtn.addEventListener('click', function() {
-      const isOpen = navLinks.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', isOpen);
-    });
-  }
+// Mobile menu
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+if (menuBtn && navLinks) {
+  menuBtn.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+}
 
-  // Dark Mode - saves choice
-  const themeBtn = document.getElementById('themeBtn');
-  if (themeBtn) {
-    if (localStorage.getItem('theme') === 'dark') {
-      document.body.classList.add('dark');
-      themeBtn.textContent = 'Light Mode';
-    }
-    themeBtn.addEventListener('click', function() {
-      const isDark = document.body.classList.toggle('dark');
-      this.textContent = isDark ? 'Light Mode' : 'Dark Mode';
-      localStorage.setItem('theme', isDark ? 'dark' : 'light');
-    });
+// Dark mode
+const themeBtn = document.getElementById('themeBtn');
+if (themeBtn) {
+  themeBtn.addEventListener('click', () => {
+    const isDark = document.body.classList.toggle('dark');
+    themeBtn.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+  });
+  if (localStorage.getItem('theme') === 'dark') {
+    document.body.classList.add('dark');
+    themeBtn.textContent = 'Light Mode';
   }
+}
 
-  // Project Filter - only on projects.html
-  document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', function() {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      this.classList.add('active');
-      const filter = this.dataset.filter;
-      document.querySelectorAll('.project-card').forEach(card => {
-        card.style.display = (filter === 'all' || card.dataset.category === filter) ? 'block' : 'none';
-      });
+// Project filters
+const filterBtns = document.querySelectorAll('.filter-btn');
+const cards = document.querySelectorAll('.project-card');
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    cards.forEach(card => {
+      card.style.display = (filter === 'all' || card.dataset.category === filter) ? '' : 'none';
     });
   });
-
-  // Form Validation - only on contact.html
-  const form = document.getElementById('contactForm');
-  if (form) {
-    const formMessage = document.getElementById('formMessage');
-    function showError(id, msg) {
-      document.getElementById(id + 'Error').textContent = msg;
-      document.getElementById(id).classList.add('invalid');
-    }
-    function clearError(id) {
-      document.getElementById(id + 'Error').textContent = '';
-      document.getElementById(id).classList.remove('invalid');
-    }
-    ['fullName', 'email', 'phone', 'message'].forEach(id => {
-      document.getElementById(id).addEventListener('input', () => clearError(id));
-    });
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      let valid = true;
-      const name = document.getElementById('fullName').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const phone = document.getElementById('phone').value.trim();
-      const msg = document.getElementById('message').value.trim();
-      if (name === '') { showError('fullName', 'Please enter your full name.'); valid = false; }
-      if (email === '') { showError('email', 'Please enter your email address.'); valid = false; }
-      else if (!email.includes('@') || !email.includes('.')) { showError('email', 'Please enter a valid email (must contain @).'); valid = false; }
-      if (phone === '') { showError('phone', 'Please enter your phone number.'); valid = false; }
-      if (msg === '') { showError('message', 'Please enter a message.'); valid = false; }
-      if (!valid) { formMessage.textContent = 'Please fix the errors above.'; return; }
-      formMessage.textContent = `Thanks, ${name}! Your message was sent.`;
-      formMessage.className = 'success';
-      form.reset();
-    });
-  }
-
-  // fetch() API - only on projects.html
-  const tipBtn = document.getElementById('tipBtn');
-  if (tipBtn) {
-    tipBtn.addEventListener('click', function() {
-      const out = document.getElementById('apiResult');
-      out.textContent = 'Loading...';
-      fetch('https://official-joke-api.appspot.com/random_joke')
-        .then(r => { if (!r.ok) throw new Error('Bad response'); return r.json(); })
-        .then(d => { out.textContent = `${d.setup} — ${d.punchline}`; })
-        .catch(() => { out.textContent = 'Could not load tip. Please try again.'; });
-    });
-  }
 });
+
+// Contact form validation
+const form = document.getElementById('contactForm');
+if (form) {
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let valid = true;
+    const check = (id, errId, test, msg) => {
+      const input = document.getElementById(id);
+      const err = document.getElementById(errId);
+      if (!test(input.value.trim())) {
+        err.textContent = msg;
+        input.classList.add('invalid');
+        valid = false;
+      } else {
+        err.textContent = '';
+        input.classList.remove('invalid');
+      }
+    };
+    check('fullName', 'fullNameError', v => v.length >= 2, 'Please enter your full name.');
+    check('email', 'emailError', v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), 'Please enter a valid email address.');
+    check('phone', 'phoneError', v => /^[0-9\s\-()+]{7,}$/.test(v), 'Please enter a valid phone number.');
+    check('topic', 'topicError', v => v !== '', 'Please choose a topic.');
+    check('message', 'messageError', v => v.length >= 10, 'Please enter a message of at least 10 characters.');
+    const msgBox = document.getElementById('formMessage');
+    if (valid) {
+      msgBox.textContent = 'Thank you! Your message was received. I will get back to you within 1 business day.';
+      msgBox.className = 'success';
+      form.reset();
+    } else {
+      msgBox.textContent = '';
+      msgBox.className = '';
+    }
+  });
+}
+
+// API tip button
+const tipBtn = document.getElementById('tipBtn');
+const apiResult = document.getElementById('apiResult');
+if (tipBtn && apiResult) {
+  tipBtn.addEventListener('click', async () => {
+    apiResult.textContent = 'Loading...';
+    try {
+      const res = await fetch('https://jsonplaceholder.typicode.com/posts/1');
+      const data = await res.json();
+      apiResult.innerHTML = '<strong>Forensics Principle:</strong> Document everything. ' + data.title + ' — Always preserve the original, work from a verified copy, and log every step for chain of custody.';
+    } catch {
+      apiResult.textContent = 'Forensics Principle: Document everything. Always preserve the original, work from a verified copy, and log every step for chain of custody.';
+    }
+  });
+}
