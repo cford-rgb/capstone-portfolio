@@ -3,76 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Colten Bounds | Contact</title>
-  <meta name="description" content="Contact Colten Bounds about IT support, SOC, incident response, or digital forensics opportunities.">
-  <link rel="stylesheet" href="style.css">
+  <title>Colten Bounds | IT & Computer Forensics</title>
+  <meta name="description" content="Portfolio of Colten Bounds, IT student focused on computer forensics, incident response, and digital evidence.">
+  <link rel="stylesheet" href="/capstone-portfolio/style.css">
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <header>
   <nav aria-label="Main navigation">
-    <a href="index.html" class="logo">Colten Bounds</a>
+    <a href="/capstone-portfolio/" class="logo">Colten Bounds</a>
     <button id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
     <ul id="navLinks">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      <li><a href="/capstone-portfolio/" class="active" aria-current="page">Home</a></li>
+      <li><a href="/capstone-portfolio/projects.html">Projects</a></li>
+      <li><a href="/capstone-portfolio/contact.html">Contact</a></li>
     </ul>
     <button id="themeBtn" type="button">Dark Mode</button>
   </nav>
 </header>
 
 <main id="main-content">
-  <h1>Contact Me</h1>
-  <p>I'm interested in IT support, SOC analyst, help desk, and digital forensics internship and entry-level roles in the Pullman / Spokane area and remote.</p>
-  <p>If you have an opening, a lab to collaborate on, or a question about one of my forensics projects, I'd love to hear from you. I typically respond within 1 business day.</p>
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&auto=format&fit=crop" alt="Computer screen showing cybersecurity code and digital forensics analysis">
+    <div>
+      <h1>Colten Bounds</h1>
+      <p class="subtitle">IT Student | Focused on Computer Forensics, Incident Response & Digital Evidence</p>
+      <p>I study how digital evidence is found, preserved, and explained. My focus is not just on recovering files — it's on doing it in a way that holds up: documented chain of custody, verified images, and clear reporting.</p>
+      <a href="/capstone-portfolio/projects.html" class="btn">See My Work</a>
+      <a href="/capstone-portfolio/contact.html" class="btn btn-secondary">Contact Me</a>
+    </div>
+  </section>
 
-  <h2>What I Can Help With</h2>
-  <ul>
-    <li>Disk imaging and hash verification</li>
-    <li>Basic incident triage and documentation</li>
-    <li>Evidence handling and chain of custody</li>
-    <li>Clear, factual incident and forensics reporting</li>
+  <h2>What I'm Focused On</h2>
+  <div class="cards">
+    <article class="card"><h3>Computer Forensics</h3><p>Disk imaging, file recovery, timeline analysis, and metadata examination. Preserving evidence without altering the original.</p></article>
+    <article class="card"><h3>Incident Response</h3><p>Identifying, containing, and investigating security incidents. From first alert to post-incident report.</p></article>
+    <article class="card"><h3>Digital Evidence & Reporting</h3><p>Writing clear, factual reports that a non-technical manager, HR team, or investigator can actually understand and act on.</p></article>
+  </div>
+
+  <h2>Why Forensics?</h2>
+  <p>I started in business communication, where I learned that how you explain something matters as much as what you find. In forensics, that matters even more. A perfect image is useless if you can't explain what you did, why you did it, and how you know the evidence wasn't changed.</p>
+  <p>My goal is to work in IT support, SOC, or digital forensics where accuracy, documentation, and clear communication are required every day.</p>
+
+  <h2>Skills & Tools</h2>
+  <ul class="skills">
+    <li>Autopsy</li><li>FTK Imager</li><li>Wireshark</li><li>Disk Imaging & Hashing</li><li>Chain of Custody</li><li>Windows & Linux</li><li>Incident Response</li><li>HTML, CSS, JavaScript</li>
   </ul>
 
-  <form id="contactForm" novalidate>
-    <label for="fullName">Full Name</label>
-    <input type="text" id="fullName" name="fullName" autocomplete="name" aria-describedby="fullNameError" required>
-    <div id="fullNameError" class="error" aria-live="polite"></div>
-
-    <label for="email">Email Address</label>
-    <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError" required>
-    <div id="emailError" class="error" aria-live="polite"></div>
-
-    <label for="phone">Phone Number</label>
-    <input type="tel" id="phone" name="phone" autocomplete="tel" aria-describedby="phoneError" required>
-    <div id="phoneError" class="error" aria-live="polite"></div>
-
-    <label for="topic">What is this about?</label>
-    <select id="topic" name="topic" aria-describedby="topicError" required>
-      <option value="">-- Choose one --</option>
-      <option value="internship">Internship / Job Opportunity</option>
-      <option value="forensics">Forensics Project / Lab</option>
-      <option value="incident">Incident Response Question</option>
-      <option value="other">Other</option>
-    </select>
-    <div id="topicError" class="error" aria-live="polite"></div>
-
-    <label for="message">Message</label>
-    <textarea id="message" name="message" rows="4" aria-describedby="messageError" required></textarea>
-    <div id="messageError" class="error" aria-live="polite"></div>
-
-    <button type="submit">Send Message</button>
-    <div id="formMessage" aria-live="polite"></div>
-  </form>
-
-  <p style="margin-top: 2rem;"><strong>Prefer LinkedIn?</strong> Connect with me on <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> and mention you found me through my portfolio.</p>
+  <h2>Certifications & Coursework (In Progress)</h2>
+  <ul>
+    <li>CompTIA A+ — Coursework</li>
+    <li>CompTIA Security+ — In Progress</li>
+    <li>Computer Forensics & Incident Response — Capstone</li>
+    <li>Networking & Systems Administration — Coursework</li>
+  </ul>
 </main>
 
 <footer>
   <p>&copy; 2026 Colten Bounds | Pullman, WA | IT & Computer Forensics Portfolio</p>
-  <p><a href="index.html">Home</a> | <a href="projects.html">Projects</a></p>
+  <p><a href="/capstone-portfolio/contact.html">Contact</a> | <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></p>
 </footer>
-<script src="script.js"></script>
+<script src="/capstone-portfolio/script.js"></script>
 </body>
 </html>
