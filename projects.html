@@ -1,89 +1,161 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Colten Bounds | Forensics Projects</title>
-  <meta name="description" content="Computer forensics projects by Colten Bounds: disk imaging, incident response, and network analysis.">
-  <link rel="stylesheet" href="/capstone-portfolio/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Alex Morgan's web design and development projects.">
+    <title>Projects | Alex Morgan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
-<a href="#main-content" class="skip-link">Skip to main content</a>
-<header>
-  <nav aria-label="Main navigation">
-    <a href="/capstone-portfolio/" class="logo">Colten Bounds</a>
-    <button id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
-    <ul id="navLinks">
-      <li><a href="/capstone-portfolio/">Home</a></li>
-      <li><a href="/capstone-portfolio/projects.html" class="active" aria-current="page">Projects</a></li>
-      <li><a href="/capstone-portfolio/contact.html">Contact</a></li>
-    </ul>
-    <button id="themeBtn" type="button">Dark Mode</button>
-  </nav>
+
+<header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="logo">Alex<span>.</span></a>
+
+        <button class="menu-toggle" aria-label="Open navigation menu"
+                aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="about.html">About / Contact</a></li>
+        </ul>
+    </nav>
 </header>
 
-<main id="main-content">
-  <h1>My Projects</h1>
-  <p>Hands-on forensics labs and investigations focused on proper process, not just tools.</p>
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">MY PORTFOLIO</p>
+        <h1>Projects & Work</h1>
+        <p>
+            A collection of creative projects showcasing my
+            interests in web design, development, and digital experiences.
+        </p>
+    </section>
 
-  <div class="filters" role="group" aria-label="Filter projects">
-    <button type="button" class="filter-btn active" data-filter="all">All</button>
-    <button type="button" class="filter-btn" data-filter="forensics">Forensics</button>
-    <button type="button" class="filter-btn" data-filter="incident">Incident Response</button>
-    <button type="button" class="filter-btn" data-filter="web">Web</button>
-  </div>
+    <section class="projects-section">
+        <div class="filter-container">
+            <h2>Explore My Work</h2>
 
-  <div class="cards">
-    <article class="card project-card" data-category="forensics">
-      <h3>Forensic Disk Imaging & Verification</h3>
-      <p><strong>Challenge:</strong> Create a forensically sound copy of a drive without altering original evidence.</p>
-      <p><strong>Process:</strong> Used FTK Imager to create a bit-by-bit image, generated MD5 and SHA-1 hashes before and after, and documented chain of custody.</p>
-      <p><strong>Result:</strong> Hashes matched, confirming the image was a verified, unaltered copy suitable for analysis.</p>
-      <p><strong>Tools:</strong> FTK Imager, Hashing, Chain of Custody Form</p>
-    </article>
+            <div class="filter-buttons" aria-label="Filter projects">
+                <button class="filter-btn active"
+                        data-filter="all" aria-pressed="true">
+                    All Projects
+                </button>
 
-    <article class="card project-card" data-category="forensics">
-      <h3>Deleted File Recovery & Timeline Analysis</h3>
-      <p><strong>Challenge:</strong> Determine what files were deleted and when, and whether activity matched a user's statement.</p>
-      <p><strong>Process:</strong> Examined image in Autopsy, recovered deleted files, reviewed file metadata and timeline, and flagged inconsistencies.</p>
-      <p><strong>Result:</strong> Recovered 12 deleted files and built a timeline showing activity on 3 key dates. Documented findings in a formal report.</p>
-      <p><strong>Tools:</strong> Autopsy, Timeline Analysis, Metadata Review</p>
-    </article>
+                <button class="filter-btn"
+                        data-filter="design" aria-pressed="false">
+                    Web Design
+                </button>
 
-    <article class="card project-card" data-category="incident">
-      <h3>Incident Response: Phishing Investigation</h3>
-      <p><strong>Challenge:</strong> A user clicked a phishing link. Determine scope and contain the incident.</p>
-      <p><strong>Process:</strong> Followed IR steps: Identify, Contain, Eradicate, Recover. Isolated host, checked email headers, reviewed browser history, and documented indicators of compromise.</p>
-      <p><strong>Result:</strong> No lateral movement found. Delivered containment checklist and recommendations for user training and email filtering.</p>
-      <p><strong>Tools:</strong> Incident Response Playbook, Email Header Analysis</p>
-    </article>
+                <button class="filter-btn"
+                        data-filter="development" aria-pressed="false">
+                    Development
+                </button>
 
-    <article class="card project-card" data-category="incident">
-      <h3>Network Traffic Analysis with Wireshark</h3>
-      <p><strong>Challenge:</strong> Identify suspicious traffic in a packet capture.</p>
-      <p><strong>Process:</strong> Filtered by protocol and IP, followed TCP streams, and identified DNS and HTTP anomalies consistent with data exfiltration.</p>
-      <p><strong>Result:</strong> Identified 2 suspicious IPs and documented packet evidence with timestamps for the incident report.</p>
-      <p><strong>Tools:</strong> Wireshark, Packet Analysis</p>
-    </article>
+                <button class="filter-btn"
+                        data-filter="creative" aria-pressed="false">
+                    Creative
+                </button>
+            </div>
 
-    <article class="card project-card" data-category="web">
-      <h3>Accessible Portfolio Website</h3>
-      <p><strong>Challenge:</strong> Build a portfolio that is accessible, responsive, and passes WAVE with zero errors.</p>
-      <p><strong>Process:</strong> Built with semantic HTML, labeled form inputs, skip link, visible focus styles, and high-contrast colors. Tested with keyboard navigation and WAVE.</p>
-      <p><strong>Result:</strong> Live on GitHub Pages, responsive on mobile and desktop, with dark mode, project filtering, and validated contact form.</p>
-      <p><strong>Tools:</strong> HTML, CSS, JavaScript, GitHub Pages, WAVE</p>
-    </article>
-  </div>
+            <p id="filter-status" class="filter-status"
+               aria-live="polite">Showing 4 projects.</p>
+        </div>
 
-  <h2>Forensics Principle</h2>
-  <button id="tipBtn" type="button">Get a Tip</button>
-  <div id="apiResult" aria-live="polite">Click to load a tip from a public API.</div>
+        <div class="projects-grid" id="projects-grid">
+
+            <article class="project-card"
+                     data-category="design">
+                <img src="images/project-1.jpg"
+                     alt="Modern e-commerce website design displayed on a screen"
+                     loading="lazy" width="600" height="400">
+
+                <div class="project-info">
+                    <p class="project-category">WEB DESIGN</p>
+                    <h3>Modern E-Commerce Website</h3>
+                    <p>
+                        Designed a clean and user-friendly online
+                        shopping experience with product categories,
+                        attractive visuals, and simple navigation.
+                    </p>
+                    <p class="tech-stack">Tools: Figma, HTML, CSS</p>
+                </div>
+            </article>
+
+            <article class="project-card"
+                     data-category="development">
+                <img src="images/project-2.jpg"
+                     alt="Productivity dashboard interface with organized tasks"
+                     loading="lazy" width="600" height="400">
+
+                <div class="project-info">
+                    <p class="project-category">DEVELOPMENT</p>
+                    <h3>Productivity Dashboard</h3>
+                    <p>
+                        Developed a dashboard concept that helps
+                        users organize tasks and track their
+                        everyday productivity.
+                    </p>
+                    <p class="tech-stack">Tools: HTML, CSS, JavaScript</p>
+                </div>
+            </article>
+
+            <article class="project-card"
+                     data-category="creative">
+                <img src="images/project-3.jpg"
+                     alt="Creative photography and visual branding project"
+                     loading="lazy" width="600" height="400">
+
+                <div class="project-info">
+                    <p class="project-category">CREATIVE</p>
+                    <h3>Visual Branding Concept</h3>
+                    <p>
+                        Explored visual identity through a coordinated
+                        color palette, typography, and creative
+                        promotional graphics.
+                    </p>
+                    <p class="tech-stack">Tools: Canva, Photoshop</p>
+                </div>
+            </article>
+
+            <article class="project-card"
+                     data-category="development">
+                <img src="images/project-4.jpg"
+                     alt="Responsive website layout shown on desktop and mobile"
+                     loading="lazy" width="600" height="400">
+
+                <div class="project-info">
+                    <p class="project-category">DEVELOPMENT</p>
+                    <h3>Responsive Business Website</h3>
+                    <p>
+                        Built a responsive business website with
+                        mobile-friendly navigation and accessible
+                        page layouts.
+                    </p>
+                    <p class="tech-stack">Tools: HTML, CSS, JavaScript</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Interested in working together?</h2>
+        <a href="about.html" class="btn btn-light">Contact Me</a>
+    </section>
 </main>
 
-<footer>
-  <p>&copy; 2026 Colten Bounds | Pullman, WA | IT & Computer Forensics Portfolio</p>
-  <p><a href="/capstone-portfolio/contact.html">Contact</a> | <a href="/capstone-portfolio/">Home</a></p>
+<footer class="site-footer">
+    <p>© 2026 Alex Morgan. All rights reserved.</p>
+    <p>Designed with creativity and purpose.</p>
 </footer>
-<script src="/capstone-portfolio/script.js"></script>
+
 </body>
 </html>
