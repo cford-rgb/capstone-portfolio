@@ -1,78 +1,178 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Colten Bounds | Contact</title>
-  <meta name="description" content="Contact Colten Bounds about IT support, SOC, incident response, or digital forensics opportunities.">
-  <link rel="stylesheet" href="/capstone-portfolio/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about Alex Morgan and get in touch.">
+    <title>About & Contact | Alex Morgan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
-<a href="#main-content" class="skip-link">Skip to main content</a>
-<header>
-  <nav aria-label="Main navigation">
-    <a href="/capstone-portfolio/" class="logo">Colten Bounds</a>
-    <button id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
-    <ul id="navLinks">
-      <li><a href="/capstone-portfolio/">Home</a></li>
-      <li><a href="/capstone-portfolio/projects.html">Projects</a></li>
-      <li><a href="/capstone-portfolio/contact.html" class="active" aria-current="page">Contact</a></li>
-    </ul>
-    <button id="themeBtn" type="button">Dark Mode</button>
-  </nav>
+
+<header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="logo">Alex<span>.</span></a>
+
+        <button class="menu-toggle" aria-label="Open navigation menu"
+                aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html" aria-current="page">About / Contact</a></li>
+        </ul>
+    </nav>
 </header>
 
-<main id="main-content">
-  <h1>Contact Me</h1>
-  <p>I'm interested in IT support, SOC analyst, help desk, and digital forensics internship and entry-level roles in the Pullman / Spokane area and remote.</p>
-  <p>If you have an opening, a lab to collaborate on, or a question about one of my forensics projects, I'd love to hear from you. I typically respond within 1 business day.</p>
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h1>About Me</h1>
+        <p>A little about my background, interests, and goals.</p>
+    </section>
 
-  <h2>What I Can Help With</h2>
-  <ul>
-    <li>Disk imaging and hash verification</li>
-    <li>Basic incident triage and documentation</li>
-    <li>Evidence handling and chain of custody</li>
-    <li>Clear, factual incident and forensics reporting</li>
-  </ul>
+    <section class="about-section">
+        <div class="about-image">
+            <img src="images/profile.jpg"
+                 alt="Alex Morgan portrait"
+                 width="500" height="600">
+        </div>
 
-  <form id="contactForm" novalidate>
-    <label for="fullName">Full Name</label>
-    <input type="text" id="fullName" name="fullName" autocomplete="name" aria-describedby="fullNameError" required>
-    <div id="fullNameError" class="error" aria-live="polite"></div>
+        <div class="about-content">
+            <p class="eyebrow">MY STORY</p>
+            <h2>Creativity meets technology.</h2>
 
-    <label for="email">Email Address</label>
-    <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError" required>
-    <div id="emailError" class="error" aria-live="polite"></div>
+            <p>
+                Hello! I'm Alex Morgan, a passionate aspiring web
+                designer and developer who enjoys combining creativity
+                with technology to solve problems.
+            </p>
 
-    <label for="phone">Phone Number</label>
-    <input type="tel" id="phone" name="phone" autocomplete="tel" aria-describedby="phoneError" required>
-    <div id="phoneError" class="error" aria-live="polite"></div>
+            <p>
+                I enjoy creating websites that are visually appealing,
+                easy to navigate, and accessible to everyone.
+                Through my projects, I continue to develop my
+                technical skills and explore new approaches to
+                digital design.
+            </p>
 
-    <label for="topic">What is this about?</label>
-    <select id="topic" name="topic" aria-describedby="topicError" required>
-      <option value="">-- Choose one --</option>
-      <option value="internship">Internship / Job Opportunity</option>
-      <option value="forensics">Forensics Project / Lab</option>
-      <option value="incident">Incident Response Question</option>
-      <option value="other">Other</option>
-    </select>
-    <div id="topicError" class="error" aria-live="polite"></div>
+            <p>
+                My goal is to create meaningful digital experiences
+                while continuing to learn, collaborate, and grow
+                as a creative professional.
+            </p>
+        </div>
+    </section>
 
-    <label for="message">Message</label>
-    <textarea id="message" name="message" rows="4" aria-describedby="messageError" required></textarea>
-    <div id="messageError" class="error" aria-live="polite"></div>
+    <section class="skills-section">
+        <div class="section-heading">
+            <p class="eyebrow">MY EXPERTISE</p>
+            <h2>Skills & Interests</h2>
+        </div>
 
-    <button type="submit">Send Message</button>
-    <div id="formMessage" aria-live="polite"></div>
-  </form>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <h3>HTML5</h3>
+                <p>Semantic and accessible page structure.</p>
+            </div>
 
-  <p style="margin-top: 2rem;"><strong>Prefer LinkedIn?</strong> Connect with me on <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> and mention you found me through my portfolio.</p>
+            <div class="skill-item">
+                <h3>CSS3</h3>
+                <p>Responsive layouts, styling, and animations.</p>
+            </div>
+
+            <div class="skill-item">
+                <h3>JavaScript</h3>
+                <p>Interactive and dynamic website features.</p>
+            </div>
+
+            <div class="skill-item">
+                <h3>UI/UX Design</h3>
+                <p>User-focused design and visual organization.</p>
+            </div>
+
+            <div class="skill-item">
+                <h3>Figma</h3>
+                <p>Wireframing and interface design.</p>
+            </div>
+
+            <div class="skill-item">
+                <h3>Creative Thinking</h3>
+                <p>Problem-solving and visual communication.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-intro">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>Let's start a conversation.</h2>
+            <p>
+                Have a question, an opportunity, or a project idea?
+                I'd love to hear from you.
+            </p>
+
+            <p class="contact-detail">
+                Email:
+                <a href="mailto:alex.morgan@example.com">
+                    alex.morgan@example.com
+                </a>
+            </p>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                       autocomplete="name" required
+                       minlength="2" maxlength="80">
+                <span class="error-message" id="name-error"
+                      aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       autocomplete="email" required maxlength="120">
+                <span class="error-message" id="email-error"
+                      aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject"
+                       required minlength="3" maxlength="120">
+                <span class="error-message" id="subject-error"
+                      aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message"
+                          rows="5" required
+                          minlength="10" maxlength="2000"></textarea>
+                <span class="error-message" id="message-error"
+                      aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Send Message
+            </button>
+
+            <p id="form-status" role="status"
+               aria-live="polite"></p>
+        </form>
+    </section>
 </main>
 
-<footer>
-  <p>&copy; 2026 Colten Bounds | Pullman, WA | IT & Computer Forensics Portfolio</p>
-  <p><a href="/capstone-portfolio/">Home</a> | <a href="/capstone-portfolio/projects.html">Projects</a></p>
+<footer class="site-footer">
+    <p>© 2026 Alex Morgan. All rights reserved.</p>
+    <p>Designed with creativity and purpose.</p>
 </footer>
-<script src="/capstone-portfolio/script.js"></script>
+
 </body>
 </html>
