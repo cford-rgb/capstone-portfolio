@@ -1,68 +1,143 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Colten Bounds | IT & Computer Forensics</title>
-  <meta name="description" content="Portfolio of Colten Bounds, IT student focused on computer forensics, incident response, and digital evidence.">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alex Morgan's personal portfolio showcasing web design, development, and creative projects.">
+    <title>Alex Morgan | Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
-<a href="#main-content" class="skip-link">Skip to main content</a>
-<header>
-  <nav aria-label="Main navigation">
-    <a href="index.html" class="logo">Colten Bounds</a>
-    <button id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
-    <ul id="navLinks">
-      <li><a href="index.html" class="active" aria-current="page">Home</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <button id="themeBtn" type="button">Dark Mode</button>
-  </nav>
+
+<header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="logo">Alex<span>.</span></a>
+
+        <button class="menu-toggle" aria-label="Open navigation menu"
+                aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About / Contact</a></li>
+        </ul>
+    </nav>
 </header>
 
-<main id="main-content">
-  <section class="hero">
-    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&auto=format&fit=crop" alt="Computer screen showing cybersecurity code and digital forensics analysis">
-    <div>
-      <h1>Colten Bounds</h1>
-      <p class="subtitle">IT Student | Focused on Computer Forensics, Incident Response & Digital Evidence</p>
-      <p>I study how digital evidence is found, preserved, and explained. My focus is not just on recovering files — it's on doing it in a way that holds up: documented chain of custody, verified images, and clear reporting.</p>
-      <a href="projects.html" class="btn">See My Work</a>
-      <a href="contact.html" class="btn btn-secondary">Contact Me</a>
-    </div>
-  </section>
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm Alex Morgan.<br>
+                I create <span class="accent-text">digital experiences.</span>
+            </h1>
+            <p class="hero-description">
+                I'm a creative web designer and aspiring developer
+                passionate about building beautiful, accessible,
+                and user-friendly digital experiences.
+            </p>
 
-  <h2>What I'm Focused On</h2>
-  <div class="cards">
-    <article class="card"><h3>Computer Forensics</h3><p>Disk imaging, file recovery, timeline analysis, and metadata examination. Preserving evidence without altering the original.</p></article>
-    <article class="card"><h3>Incident Response</h3><p>Identifying, containing, and investigating security incidents. From first alert to post-incident report.</p></article>
-    <article class="card"><h3>Digital Evidence & Reporting</h3><p>Writing clear, factual reports that a non-technical manager, HR team, or investigator can actually understand and act on.</p></article>
-  </div>
+            <div class="hero-buttons">
+                <a href="projects.html" class="btn btn-primary">
+                    Explore My Work
+                </a>
+                <a href="about.html" class="btn btn-outline">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
 
-  <h2>Why Forensics?</h2>
-  <p>I started in business communication, where I learned that how you explain something matters as much as what you find. In forensics, that matters even more. A perfect image is useless if you can't explain what you did, why you did it, and how you know the evidence wasn't changed.</p>
-  <p>My goal is to work in IT support, SOC, or digital forensics where accuracy, documentation, and clear communication are required every day.</p>
+        <div class="hero-image">
+            <img src="images/profile.jpg"
+                 alt="Portrait of Alex Morgan"
+                 width="500" height="600">
+        </div>
+    </section>
 
-  <h2>Skills & Tools</h2>
-  <ul class="skills">
-    <li>Autopsy</li><li>FTK Imager</li><li>Wireshark</li><li>Disk Imaging & Hashing</li><li>Chain of Custody</li><li>Windows & Linux</li><li>Incident Response</li><li>HTML, CSS, JavaScript</li>
-  </ul>
+    <section class="intro-section">
+        <div class="section-heading">
+            <p class="eyebrow">WHAT I DO</p>
+            <h2>Turning ideas into meaningful experiences.</h2>
+        </div>
 
-  <h2>Certifications & Coursework (In Progress)</h2>
-  <ul>
-    <li>CompTIA A+ — Coursework</li>
-    <li>CompTIA Security+ — In Progress</li>
-    <li>Computer Forensics & Incident Response — Capstone</li>
-    <li>Networking & Systems Administration — Coursework</li>
-  </ul>
+        <div class="service-grid">
+            <article class="service-card">
+                <span class="service-number">01</span>
+                <h3>Web Design</h3>
+                <p>
+                    Creating clean, visually appealing layouts
+                    focused on usability and accessibility.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <span class="service-number">02</span>
+                <h3>Web Development</h3>
+                <p>
+                    Building responsive websites using HTML,
+                    CSS, JavaScript, and modern web practices.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <span class="service-number">03</span>
+                <h3>Creative Thinking</h3>
+                <p>
+                    Combining creativity and problem-solving
+                    to develop useful digital solutions.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="featured-section">
+        <div class="section-heading">
+            <p class="eyebrow">SELECTED WORK</p>
+            <h2>Some of my recent projects.</h2>
+        </div>
+
+        <div class="featured-grid">
+            <article class="project-card">
+                <img src="images/project-1.jpg"
+                     alt="Preview of a modern online store website"
+                     loading="lazy" width="600" height="400">
+                <div class="project-info">
+                    <p class="project-category">WEB DESIGN</p>
+                    <h3>Modern E-Commerce Website</h3>
+                    <p>A clean online shopping experience with intuitive navigation.</p>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <img src="images/project-2.jpg"
+                     alt="Preview of a personal productivity dashboard"
+                     loading="lazy" width="600" height="400">
+                <div class="project-info">
+                    <p class="project-category">WEB DEVELOPMENT</p>
+                    <h3>Productivity Dashboard</h3>
+                    <p>A simple dashboard concept designed to organize daily tasks.</p>
+                </div>
+            </article>
+        </div>
+
+        <a href="projects.html" class="text-link">View All Projects →</a>
+    </section>
+
+    <section class="cta-section">
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>Let's create something great together.</h2>
+        <a href="about.html" class="btn btn-light">Contact Me</a>
+    </section>
 </main>
 
-<footer>
-  <p>&copy; 2026 Colten Bounds | Pullman, WA | IT & Computer Forensics Portfolio</p>
-  <p><a href="contact.html">Contact</a> | <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></p>
+<footer class="site-footer">
+    <p>© 2026 Alex Morgan. All rights reserved.</p>
+    <p>Designed with creativity and purpose.</p>
 </footer>
-<script src="script.js"></script>
+
 </body>
 </html>
