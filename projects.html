@@ -4,19 +4,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore Alex Morgan's web design and development projects.">
-    <title>Projects | Alex Morgan</title>
+    <meta name="description" content="My personal projects and creative work.">
+    <title>My Projects | Portfolio</title>
+
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
+
 <body>
 
 <header class="site-header">
     <nav class="navbar" aria-label="Main navigation">
         <a href="index.html" class="logo">Alex<span>.</span></a>
 
-        <button class="menu-toggle" aria-label="Open navigation menu"
-                aria-expanded="false" aria-controls="nav-links">
+        <button class="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links">
             <span></span><span></span><span></span>
         </button>
 
@@ -29,20 +33,19 @@
 </header>
 
 <main>
+
     <section class="page-banner">
         <p class="eyebrow">MY PORTFOLIO</p>
         <h1>Projects & Work</h1>
-        <p>
-            A collection of creative projects showcasing my
-            interests in web design, development, and digital experiences.
-        </p>
+        <p>Explore my creative work, designs, and development projects.</p>
     </section>
 
     <section class="projects-section">
-        <div class="filter-container">
-            <h2>Explore My Work</h2>
 
-            <div class="filter-buttons" aria-label="Filter projects">
+        <div class="filter-container">
+            <h2>My Recent Projects</h2>
+
+            <div class="filter-buttons">
                 <button class="filter-btn active"
                         data-filter="all" aria-pressed="true">
                     All Projects
@@ -64,92 +67,99 @@
                 </button>
             </div>
 
-            <p id="filter-status" class="filter-status"
-               aria-live="polite">Showing 4 projects.</p>
+            <p id="filter-status" aria-live="polite">
+                Showing 4 projects.
+            </p>
         </div>
 
         <div class="projects-grid" id="projects-grid">
 
-            <article class="project-card"
-                     data-category="design">
+            <!-- PROJECT 1 -->
+            <article class="project-card" data-category="design">
+
                 <img src="images/project-1.jpg"
-                     alt="Modern e-commerce website design displayed on a screen"
-                     loading="lazy" width="600" height="400">
+                     alt="Preview of my first website design"
+                     loading="lazy">
 
                 <div class="project-info">
                     <p class="project-category">WEB DESIGN</p>
                     <h3>Modern E-Commerce Website</h3>
                     <p>
-                        Designed a clean and user-friendly online
-                        shopping experience with product categories,
-                        attractive visuals, and simple navigation.
+                        A modern online shopping website designed
+                        with attractive visuals and easy navigation.
                     </p>
-                    <p class="tech-stack">Tools: Figma, HTML, CSS</p>
+                    <p class="tech-stack">Tools: HTML, CSS, Figma</p>
                 </div>
+
             </article>
 
-            <article class="project-card"
-                     data-category="development">
+            <!-- PROJECT 2 -->
+            <article class="project-card" data-category="development">
+
                 <img src="images/project-2.jpg"
-                     alt="Productivity dashboard interface with organized tasks"
-                     loading="lazy" width="600" height="400">
+                     alt="Preview of my productivity dashboard"
+                     loading="lazy">
 
                 <div class="project-info">
                     <p class="project-category">DEVELOPMENT</p>
                     <h3>Productivity Dashboard</h3>
                     <p>
-                        Developed a dashboard concept that helps
-                        users organize tasks and track their
-                        everyday productivity.
+                        A dashboard concept designed to organize
+                        everyday tasks and improve productivity.
                     </p>
                     <p class="tech-stack">Tools: HTML, CSS, JavaScript</p>
                 </div>
+
             </article>
 
-            <article class="project-card"
-                     data-category="creative">
+            <!-- PROJECT 3 -->
+            <article class="project-card" data-category="creative">
+
                 <img src="images/project-3.jpg"
-                     alt="Creative photography and visual branding project"
-                     loading="lazy" width="600" height="400">
+                     alt="Preview of my creative branding project"
+                     loading="lazy">
 
                 <div class="project-info">
                     <p class="project-category">CREATIVE</p>
                     <h3>Visual Branding Concept</h3>
                     <p>
-                        Explored visual identity through a coordinated
-                        color palette, typography, and creative
-                        promotional graphics.
+                        A creative branding project exploring
+                        colors, typography, and graphic design.
                     </p>
                     <p class="tech-stack">Tools: Canva, Photoshop</p>
                 </div>
+
             </article>
 
-            <article class="project-card"
-                     data-category="development">
+            <!-- PROJECT 4 -->
+            <article class="project-card" data-category="development">
+
                 <img src="images/project-4.jpg"
-                     alt="Responsive website layout shown on desktop and mobile"
-                     loading="lazy" width="600" height="400">
+                     alt="Preview of my responsive website project"
+                     loading="lazy">
 
                 <div class="project-info">
                     <p class="project-category">DEVELOPMENT</p>
                     <h3>Responsive Business Website</h3>
                     <p>
-                        Built a responsive business website with
-                        mobile-friendly navigation and accessible
-                        page layouts.
+                        A responsive website designed to work
+                        smoothly across mobile and desktop screens.
                     </p>
                     <p class="tech-stack">Tools: HTML, CSS, JavaScript</p>
                 </div>
+
             </article>
 
         </div>
+
     </section>
 
     <section class="cta-section">
         <p class="eyebrow">LET'S CONNECT</p>
-        <h2>Interested in working together?</h2>
+        <h2>Have a project in mind?</h2>
         <a href="about.html" class="btn btn-light">Contact Me</a>
     </section>
+
 </main>
 
 <footer class="site-footer">
