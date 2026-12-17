@@ -1,0 +1,14 @@
+personal-portfolio/
+├── index.html
+├── projects.html
+├── about.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+└── images/
+    ├── profile.jpg
+    ├── project-1.jpg
+    ├── project-2.jpg
+    ├── project-3.jpg
+    └── project-4.jpg
